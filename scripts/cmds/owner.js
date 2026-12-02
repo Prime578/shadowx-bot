@@ -15,11 +15,13 @@ module.exports = {
 
   onStart: async function ({ api, event, message }) {
 
-    const ownerName = "Ry Samir";
-    const ownerAge = "15";
-    const fbName = "Ry Samir";
-    const messenger = "https://www.facebook.com/share/1A8QEYNqWs/";
-    const address = "Tangail, Dhaka, Bangladesh";
+    const ownerName = "Negative Xalman";
+    const ownerAge = "18";
+    const fbName = "Maybe NX";
+    const messenger = "https://www.facebook.com/xalman.dev";
+    const whatsapp = "https://wa.me/qr/2SDY4QQTMJR7H1";
+    const telegram = "@Negativexalman";
+    const address = "Narsingdi, Dhaka, Bangladesh";
     const religion = "Islam";
     const apiServer = "https://xalman-apis.vercel.app";
     const relationship = "Single";
@@ -31,22 +33,22 @@ module.exports = {
 ━━━━━━━━━━━━━━━━━━━━━
 
 👤 𝗔𝗕𝗢𝗨𝗧 𝗠𝗘:
-● Name: Samir
-● Age: 15+
-● Relationship: Single 
-● Religion: Islam
-● Address: Tangail 
+● Name: ${Ry Samir}
+● Age: ${15+}
+● Relationship: ${Single}
+● Religion: ${Islam}
+● Address: ${address}
 
 📞 𝗖𝗢𝗡𝗧𝗔𝗖𝗧 𝗗𝗘𝗧𝗔𝗜𝗟𝗦:
-● Facebook: Ry Samir 
-● Fb Link: https://www.facebook.com/share/1Q8AVAxVvt/
-● WhatsApp: 0161××××××
-● Telegram: Nothing
-● API Server:Nai
+● Facebook: ${Ry Samir}
+● Fb Link: ${https://www.facebook.com/share/1CjUaorRpH/}
+● WhatsApp: ${0161×××××@}
+● Telegram: ${Nothing}
+● API Server: ${Nai}
 
 ⏰ 𝗗𝗔𝗧𝗘 & 𝗧𝗜𝗠𝗘 (𝗕𝗗):
-● 2 December 2026
-● 3:17:20
+● ${timeBD.format("2, 11, 2026")}
+● ${timeBD.format("Gmt+6")}
 ━━━━━━━━━━━━━━━━━━━━━`;
 
     try {
